@@ -3,60 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Love ❤️</title>
+<title>My Pyari Nangu ❤️</title>
 
 <style>
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
 body{
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
-    font-family:Arial,sans-serif;
-    overflow:hidden;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff5f8f,#ff9ec4);
+font-family:Arial,sans-serif;
+overflow:hidden;
 }
 
 .container{
-    text-align:center;
+text-align:center;
+background:rgba(255,255,255,.15);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(8px);
 }
 
-.bear{
-    font-size:120px;
-    animation:upDown 2s infinite;
-}
-
-.heart{
-    font-size:60px;
-    animation:pulse 1s infinite;
+img{
+width:260px;
+border-radius:15px;
 }
 
 h1{
-    color:white;
-    margin-top:20px;
-    font-size:40px;
+font-size:45px;
+color:white;
+margin-top:15px;
+animation:glow 2s infinite;
+}
+
+h2{
+color:#fff8a8;
+margin-top:10px;
+font-size:35px;
 }
 
 p{
-    color:white;
-    font-size:22px;
-    margin-top:10px;
+font-size:28px;
+color:white;
+margin-top:15px;
 }
 
-@keyframes pulse{
-    0%{transform:scale(1);}
-    50%{transform:scale(1.3);}
-    100%{transform:scale(1);}
+.heart{
+position:absolute;
+color:red;
+font-size:25px;
+animation:float 6s linear infinite;
 }
 
-@keyframes upDown{
-    0%,100%{transform:translateY(0);}
-    50%{transform:translateY(-15px);}
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+100%{
+transform:translateY(-100vh);
+opacity:1;
+}
+}
+
+@keyframes glow{
+0%,100%{text-shadow:0 0 10px white;}
+50%{text-shadow:0 0 30px red;}
 }
 </style>
 </head>
@@ -64,11 +82,26 @@ p{
 <body>
 
 <div class="container">
-    <div class="bear">🧸</div>
-    <div class="heart">❤️</div>
-    <h1>I Love You ❤️</h1>
-    <p>Will You Always Stay With Me? 🥺💖</p>
+<img src="https://media.tenor.com/4Qjz0JQ8cM8AAAAi/bear-kiss-love.gif" alt="Bear Kiss">
+
+<h1>💖 My Pyari Nangu 💖</h1>
+
+<h2>You Are meri chikni nangu tuje itni kisi dunga n mota kr dunga my laal my don , gu bhi kha tu ,pr meri hi baat mana kr 🥹❤️</h2>
+
+<p>💋 Sending You Lots Of Kisses 💋</p>
 </div>
+
+<script>
+for(let i=0;i<30;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=(3+Math.random()*4)+"s";
+h.style.fontSize=(20+Math.random()*20)+"px";
+document.body.appendChild(h);
+}
+</script>
 
 </body>
 </html>
